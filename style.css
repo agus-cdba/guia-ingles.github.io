@@ -1,0 +1,67 @@
+:root {
+  --nav-bg: #ffffff;
+  --nav-text: #222222;
+  --intro-bg: #f5f5f5;
+  --page-bg: #ffffff;
+  --text-color: #222222;
+}
+
+/* Apply variables (use !important where Bootstrap might override) */
+body { background: var(--page-bg) !important; color: var(--text-color) !important; }
+nav.navbar { background: var(--nav-bg) !important; }
+nav.navbar .nav-link, nav.navbar .navbar-brand { color: var(--nav-text) !important; }
+header.hero { background: var(--intro-bg) !important; }
+
+
+:root {
+  --nav-bg: #ffffff;
+  --intro-bg: #f5f5f5;
+  --page-bg: #ffffff;
+  --text-color: #000000;
+}
+body { background: var(--page-bg); color: var(--text-color); }
+nav.navbar { background: var(--nav-bg) !important; }
+header.hero { background: var(--intro-bg); }
+/* style.css - Light mode */
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: #f8fafc; color: #111827; }
+.hero { background: linear-gradient(90deg,#e9f2ff,#ffffff); border-radius: .5rem; }
+.accordion-button:not(.collapsed) { background: linear-gradient(90deg,#eef6ff,#ffffff); }
+.topic-block { padding: 1.25rem; border-radius: .5rem; margin-bottom: 1rem; box-shadow: 0 2px 8px rgba(16,24,40,0.03); }
+.example-row { display:flex; gap:.5rem; align-items:center; margin-top:.5rem; }
+.speech-btn { min-width:40px; }
+.fade-in { opacity: 0; transform: translateY(12px); transition: all 400ms ease; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+.footer { text-align:center; padding:2rem 0; color:#6b7280; font-size:.95rem; }
+code.kwd { font-weight:600; background:#f1f5f9; padding:.1rem .35rem; border-radius:.25rem; }
+.small-title { font-weight:600; margin-top:.5rem; }
+.navbar-brand span {
+  font-size: 1.1rem;
+}
+
+.nav-link {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #374151 !important;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+.navbar {
+  backdrop-filter: blur(6px);
+}
+#inicio{
+  background: #111827;
+}
+.navbar {
+  background-color: #1b645c !important;
+}
+
+.navbar-light .navbar-nav .nav-link {
+  color: rgb(146, 46, 46) !important;
+}
+
+.navbar-brand small {
+  color: rgb(128, 17, 17) !important;
+}

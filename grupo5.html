@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1er Año - Inglés | Grupo 5 | Victor Mercante</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #1A2A4A;
+            --beige: #F5F1E8;
+            --beige-dark: #E8E2D1;
+            --white: #FFFFFF;
+            --black: #2C2C2C;
+            --gray: #6B7280;
+            --gray-light: #E5E7EB;
+            --accent: #3A506B;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--white);
+            color: var(--black);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: var(--white);
+            border-bottom: 1px solid var(--gray-light);
+            padding: 25px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background-color: var(--navy);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .logo-text h1 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        .logo-text p {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+
+        .back-button {
+            background-color: var(--beige);
+            color: var(--navy);
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            border: 1px solid var(--gray-light);
+        }
+
+        .back-button:hover {
+            background-color: var(--navy);
+            color: var(--white);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 60px 0 40px;
+            text-align: center;
+            background-color: var(--beige);
+            margin-bottom: 50px;
+        }
+
+        .hero h2 {
+            font-size: 2rem;
+            color: var(--navy);
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Content Sections */
+        .content-section {
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            color: var(--navy);
+            margin-bottom: 25px;
+            font-weight: 600;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--navy);
+        }
+
+        /* Grammar Grid */
+        .grammar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .grammar-card {
+            background-color: var(--white);
+            border: 1px solid var(--gray-light);
+            border-radius: 8px;
+            padding: 25px;
+            transition: all 0.3s ease;
+        }
+
+        .grammar-card:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            transform: translateY(-2px);
+        }
+
+        .grammar-title {
+            font-size: 1.2rem;
+            color: var(--navy);
+            margin-bottom: 15px;
+            font-weight: 600;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--gray-light);
+        }
+
+        .explanation {
+            margin-bottom: 15px;
+            color: var(--black);
+            font-style: italic;
+            font-size: 0.95rem;
+        }
+
+        .examples {
+            background-color: var(--beige);
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+
+        .examples h5 {
+            color: var(--navy);
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+
+        .examples ul {
+            padding-left: 20px;
+        }
+
+        .examples li {
+            margin-bottom: 5px;
+        }
+
+        .topic-list {
+            list-style: none;
+        }
+
+        .topic-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid var(--beige);
+            color: var(--black);
+            position: relative;
+            padding-left: 15px;
+        }
+
+        .topic-list li:before {
+            content: "•";
+            color: var(--navy);
+            position: absolute;
+            left: 0;
+        }
+
+        /* Vocabulary Grid */
+        .vocabulary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .vocabulary-card {
+            background-color: var(--white);
+            border: 1px solid var(--gray-light);
+            border-radius: 8px;
+            padding: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .vocabulary-card:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            transform: translateY(-2px);
+        }
+
+        .vocabulary-title {
+            font-size: 1.1rem;
+            color: var(--navy);
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        /* Competencies Section */
+        .competencies-section {
+            background-color: var(--beige);
+            padding: 30px;
+            border-radius: 8px;
+            margin: 40px 0;
+        }
+
+        .competencies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .competency-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        .competency-title {
+            font-size: 1.1rem;
+            color: var(--navy);
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        /* Team Section */
+        .team-section {
+            background-color: var(--beige);
+            padding: 30px;
+            border-radius: 8px;
+            margin: 50px 0;
+        }
+
+        .team-section h3 {
+            color: var(--navy);
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .team-members {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .member {
+            background-color: var(--white);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: var(--navy);
+            border: 1px solid var(--gray-light);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--navy);
+            color: var(--white);
+            padding: 40px 0;
+            margin-top: 80px;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 8px 0;
+            opacity: 0.8;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 15px;
+            }
+
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .grammar-grid, .vocabulary-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">VM</div>
+                    <div class="logo-text">
+                        <h1>Victor Mercante EESTN3</h1>
+                        <p>1er Año - Contenidos de Inglés</p>
+                    </div>
+                </div>
+                <a href="inicio.html" class="back-button">← Volver al Inicio</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="hero">
+            <h2>Contenidos de Inglés - 1er Año</h2>
+            <p>Desarrollado por el Grupo 5 - 6to B</p>
+        </section>
+
+        <section class="content-section">
+            <h3 class="section-title">Gramática Principal</h3>
+            <div class="grammar-grid">
+                <div class="grammar-card">
+                    <h4 class="grammar-title">VERB TO BE</h4>
+                    <p class="explanation">Se utiliza para describir estados, identidades y características. Es el verbo más básico en inglés.</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li>I <strong>am</strong> a student.</li>
+                            <li>She <strong>is</strong> from Argentina.</li>
+                            <li>They <strong>are</strong> happy.</li>
+                            <li><strong>Are</strong> you tired? Yes, I <strong>am</strong>.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grammar-card">
+                    <h4 class="grammar-title">HAVE GOT / HAS GOT</h4>
+                    <p class="explanation">Se usa para expresar posesión o características físicas. Equivale a "tener" en español.</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li>I <strong>have got</strong> a new car.</li>
+                            <li>She <strong>has got</strong> blue eyes.</li>
+                            <li>We <strong>haven't got</strong> any money.</li>
+                            <li><strong>Have</strong> you <strong>got</strong> a pen?</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grammar-card">
+                    <h4 class="grammar-title">ARTÍCULOS INDEFINIDOS: A / AN</h4>
+                    <p class="explanation">Se usan antes de sustantivos singulares contables para indicar "uno" o "algún". "A" va antes de sonidos consonánticos, "AN" antes de sonidos vocálicos.</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li>I need <strong>a</strong> pencil.</li>
+                            <li>She is <strong>an</strong> engineer.</li>
+                            <li>It's <strong>a</strong> beautiful day.</li>
+                            <li>He has <strong>an</strong> apple.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grammar-card">
+                    <h4 class="grammar-title">NUMERACIÓN</h4>
+                    <p class="explanation">Los números cardinales indican cantidad, los ordinales indican posición o orden.</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li><strong>Cardinales:</strong> one, two, three, ten, twenty</li>
+                            <li><strong>Ordinales:</strong> first (1st), second (2nd), third (3rd), tenth (10th)</li>
+                            <li>My house is number <strong>twenty-five</strong>.</li>
+                            <li>This is my <strong>first</strong> English class.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grammar-card">
+                    <h4 class="grammar-title">ADJETIVOS POSESIVOS</h4>
+                    <p class="explanation">Indican posesión o relación. Siempre van antes del sustantivo.</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li><strong>My</strong> book is on the table.</li>
+                            <li>Is this <strong>your</strong> pencil?</li>
+                            <li><strong>Their</strong> house is big.</li>
+                            <li><strong>Our</strong> teacher is very nice.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grammar-card">
+                    <h4 class="grammar-title">SIMPLE PRESENT</h4>
+                    <p class="explanation">Se usa para hablar de hábitos, rutinas, hechos generales y situaciones permanentes.</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li>I <strong>work</strong> every day.</li>
+                            <li>She <strong>doesn't like</strong> coffee.</li>
+                            <li><strong>Do</strong> you <strong>play</strong> football?</li>
+                            <li>The sun <strong>rises</strong> in the east.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grammar-card">
+                    <h4 class="grammar-title">PRESENT CONTINUOUS</h4>
+                    <p class="explanation">Se usa para acciones que están ocurriendo en el momento del habla o planes futuros.</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li>I <strong>am studying</strong> English now.</li>
+                            <li>She <strong>isn't working</strong> today.</li>
+                            <li><strong>Are</strong> you <strong>listening</strong> to me?</li>
+                            <li>They <strong>are coming</strong> tomorrow.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grammar-card">
+                    <h4 class="grammar-title">THERE IS / THERE ARE</h4>
+                    <p class="explanation">Se usa para indicar la existencia de algo o alguien en un lugar específico.</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li><strong>There is</strong> a book on the table.</li>
+                            <li><strong>There are</strong> many students in the classroom.</li>
+                            <li><strong>Is there</strong> a bank near here?</li>
+                            <li><strong>There aren't</strong> any chairs in this room.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h3 class="section-title">Vocabulario</h3>
+            <div class="vocabulary-grid">
+                <div class="vocabulary-card">
+                    <h4 class="vocabulary-title">Países y Nacionalidades</h4>
+                    <p class="explanation">Vocabulario para identificar países de origen y nacionalidades.</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li>Country: Argentina → Nationality: Argentine</li>
+                            <li>Country: United States → Nationality: American</li>
+                            <li>Country: Spain → Nationality: Spanish</li>
+                            <li>Country: Brazil → Nationality: Brazilian</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="vocabulary-card">
+                    <h4 class="vocabulary-title">Profesiones</h4>
+                    <p class="explanation">Vocabulario para describir diferentes trabajos y ocupaciones.</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li>Teacher, doctor, engineer</li>
+                            <li>Student, chef, architect</li>
+                            <li>Nurse, lawyer, programmer</li>
+                            <li>Mechanic, electrician, plumber</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="vocabulary-card">
+                    <h4 class="vocabulary-title">Asignaturas Escolares</h4>
+                    <p class="explanation">Vocabulario para nombrar diferentes materias escolares.</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li>Mathematics, Science, History</li>
+                            <li>English, Spanish, Geography</li>
+                            <li>Physical Education, Art, Music</li>
+                            <li>Technology, Computing, Workshop</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="vocabulary-card">
+                    <h4 class="vocabulary-title">Habitaciones y Muebles</h4>
+                    <p class="explanation">Vocabulario para describir partes de una casa y sus muebles.</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li>Rooms: bedroom, kitchen, living room, bathroom</li>
+                            <li>Furniture: bed, table, chair, sofa</li>
+                            <li>Appliances: refrigerator, stove, television</li>
+                            <li>In the bedroom: wardrobe, mirror, lamp</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h3 class="section-title">Estructuras Gramaticales Complementarias</h3>
+            <div class="grammar-grid">
+                <div class="grammar-card">
+                    <h4 class="grammar-title">CAN / CAN'T</h4>
+                    <p class="explanation">Se usa para expresar habilidad, posibilidad o para pedir permiso.</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li>I <strong>can</strong> speak English.</li>
+                            <li>She <strong>can't</strong> swim.</li>
+                            <li><strong>Can</strong> you help me?</li>
+                            <li><strong>Can</strong> I use your phone?</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grammar-card">
+                    <h4 class="grammar-title">SUSTANTIVOS CONTABLES E INCONTABLES</h4>
+                    <p class="explanation">Los sustantivos contables pueden contarse (libros, sillas), los incontables no (agua, azúcar).</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li><strong>Countable:</strong> an apple, two apples</li>
+                            <li><strong>Uncountable:</strong> water, rice, information</li>
+                            <li>I need <strong>some</strong> bread.</li>
+                            <li>There isn't <strong>any</strong> milk.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grammar-card">
+                    <h4 class="grammar-title">HOW MUCH / HOW MANY</h4>
+                    <p class="explanation">Se usan para preguntar sobre cantidades. "How much" con incontables, "How many" con contables.</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li><strong>How much</strong> sugar do you need?</li>
+                            <li><strong>How many</strong> students are in the class?</li>
+                            <li><strong>How much</strong> does it cost?</li>
+                            <li><strong>How many</strong> books have you read?</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grammar-card">
+                    <h4 class="grammar-title">MUST / MUSTN'T</h4>
+                    <p class="explanation">Se usa para expresar obligación (must) o prohibición (mustn't).</p>
+                    <div class="examples">
+                        <h5>Ejemplos:</h5>
+                        <ul>
+                            <li>You <strong>must</strong> study for the exam.</li>
+                            <li>Students <strong>mustn't</strong> use phones in class.</li>
+                            <li>We <strong>must</strong> wear a uniform.</li>
+                            <li>You <strong>mustn't</strong> smoke here.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h3 class="section-title">Vocabulario Técnico</h3>
+            <div class="grammar-card">
+                <p class="explanation">Vocabulario específico relacionado con tecnología, computación y taller técnico.</p>
+                <div class="examples">
+                    <h5>Ejemplos:</h5>
+                    <ul>
+                        <li><strong>Computing:</strong> keyboard, mouse, screen, software, hardware</li>
+                        <li><strong>Workshop tools:</strong> hammer, screwdriver, wrench, pliers</li>
+                        <li><strong>Technical instructions:</strong> connect, install, assemble, measure</li>
+                        <li><strong>Safety procedures:</strong> wear gloves, protective glasses, be careful</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="competencies-section">
+            <h3 class="section-title">Competencias y Habilidades Desarrolladas</h3>
+            <div class="competencies-grid">
+                <div class="competency-card">
+                    <h4 class="competency-title">Comunicación Oral</h4>
+                    <ul class="topic-list">
+                        <li>Participación en conversaciones</li>
+                        <li>Juegos de roles</li>
+                        <li>Prácticas cotidianas</li>
+                        <li>Puesta en común de trabajos</li>
+                        <li>Exposición de actividades</li>
+                    </ul>
+                </div>
+                <div class="competency-card">
+                    <h4 class="competency-title">Producción Escrita</h4>
+                    <ul class="topic-list">
+                        <li>Elaboración de diálogos básicos</li>
+                        <li>Situaciones trabajadas en clase</li>
+                        <li>Lecturas comprensivas</li>
+                        <li>Textos narrativos y descriptivos</li>
+                        <li>Instrucciones simples</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="team-section">
+            <h3>Integrantes del Grupo 5 - 6to B</h3>
+            <div class="team-members">
+                <span class="member">Aranda</span>
+                <span class="member">Córdoba</span>
+                <span class="member">Faini</span>
+                <span class="member">Dalmaso</span>
+                <span class="member">Sandoval</span>
+                <span class="member">Insaurralde</span>
+                <span class="member">Ledesma</span>
+            </div>
+        </div>
+
+        <footer>
+            <p>Victor Mercante EESTN3 - 6to B</p>
+            <p>1er Año - Contenidos de Inglés - Desarrollado por el Grupo 5</p>
+        </footer>
+    </div>
+</body>
+</html>

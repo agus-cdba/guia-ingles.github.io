@@ -1,0 +1,611 @@
+
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English 4º Year – Learning Site</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+ <nav class="navbar navbar-expand-lg navbar-light shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+        <small class="text-muted ms-2">Inglés • Nivel Secundaria</small>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#temas">Temas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#actividad">Actividad</a></li>
+          <li class="nav-item"><a class="nav-link" href="#practica">Examen</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="inicio" class="hero d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h1 class="display-5 fw-bold">Inglés para 4º Año — <span class="underline">claro, práctico y evaluable</span></h1>
+          <p class="lead">Material diseñado para estudiantes de secundaria: explicaciones en español e inglés, ejercicios tipo evaluación, actividades de traducción.</p>
+
+          <div class="d-flex gap-2 mt-3">
+            <a class="btn btn-primary btn-lg" href="#temas"><i class="bi bi-book-half me-2"></i>Ver Temas</a>
+          </div>
+
+          <div class="mt-4 d-flex gap-3 align-items-center">
+            <div class="small text-muted">Curso</div>
+            <div class="badge bg-info text-dark">4º Año - Secundaria</div>
+          </div>
+        </div>
+
+  </header>
+  <section id="temas" class="container py-5 fade-in">
+  <h2 class="fw-bold mb-3">Temas</h2>
+  <main class="container my-5" id="topics">
+    <div class="accordion" id="topicsAccordion">
+
+    <div class="accordion-item fade-in topic-block">
+      <h2 class="accordion-header" id="heading-t1">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-t1" aria-expanded="false" aria-controls="collapse-t1">
+          Verb Tenses Review — Present & Past (Simple / Continuous)
+        </button>
+      </h2>
+      <div id="collapse-t1" class="accordion-collapse collapse" aria-labelledby="heading-t1" data-bs-parent="#topicsAccordion">
+        <div class="accordion-body">
+          <p><strong>Explanation (EN):</strong></p>
+          <p>A clear and confident use of verb tenses is essential for accurate communication. The Present Simple is used for habitual actions, general facts and scheduled events (e.g., "She works at a bank."). The Present Continuous (Progressive) describes actions happening now or temporary situations ("They are studying for exams.").<br><br>The Past Simple describes completed actions at a specific time in the past ("I visited my aunt yesterday."), while the Past Continuous describes an action that was in progress at a particular time in the past ("I was reading when the phone rang.").<br><br>A good strategy for students is to identify time expressions: 'every day', 'always' (Present Simple), 'now', 'at the moment' (Present Continuous), and explicit past time markers for Past Simple such as 'last week', 'two days ago'. Past Continuous often appears together with Past Simple to show interruption.</p>
+          <p class="small-title">Explicación (ES):</p>
+          <p>Un uso claro y correcto de los tiempos verbales es esencial para comunicarse con precisión. El Present Simple se usa para hábitos, hechos generales y horarios (ej.: "She works at a bank."). El Present Continuous describe acciones en este momento o situaciones temporales ("They are studying for exams.").<br><br>El Past Simple expresa acciones completadas en un momento específico en el pasado ("I visited my aunt yesterday."), mientras que el Past Continuous describe una acción en curso en un momento pasado ("I was reading when the phone rang.").<br><br>Una estrategia útil es identificar expresiones temporales: 'every day', 'always' (Present Simple), 'now', 'at the moment' (Present Continuous), y marcadores de tiempo para Past Simple como 'last week', 'two days ago'. Past Continuous suele aparecer con Past Simple para mostrar interrupciones.</p>
+          <div class="mt-3">
+            <h6>Examples:</h6>
+            
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">I usually get up at 7 am.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Normalmente me levanto a las 7 am.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('I usually get up at 7 am.', 'Normalmente me levanto a las 7 am.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('I usually get up at 7 am.', 'Normalmente me levanto a las 7 am.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">She is studying English this afternoon.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Ella está estudiando inglés esta tarde.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('She is studying English this afternoon.', 'Ella está estudiando inglés esta tarde.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('She is studying English this afternoon.', 'Ella está estudiando inglés esta tarde.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">They were playing football when it started to rain.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Estaban jugando al fútbol cuando empezó a llover.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('They were playing football when it started to rain.', 'Estaban jugando al fútbol cuando empezó a llover.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('They were playing football when it started to rain.', 'Estaban jugando al fútbol cuando empezó a llover.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="accordion-item fade-in topic-block">
+      <h2 class="accordion-header" id="heading-t2">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-t2" aria-expanded="false" aria-controls="collapse-t2">
+          Personal Information Vocabulary & Grammar Structures
+        </button>
+      </h2>
+      <div id="collapse-t2" class="accordion-collapse collapse" aria-labelledby="heading-t2" data-bs-parent="#topicsAccordion">
+        <div class="accordion-body">
+          <p><strong>Explanation (EN):</strong></p>
+          <p>Vocabulary about personal information includes words and questions to describe identity and background: 'name', 'age', 'address', 'occupation', 'nationality', 'marital status'. Grammar structures to practise are simple interrogatives ('What is your name?'), short answers ('Yes, I am.' / 'No, I don't.'), and possessive adjectives ('my', 'your', 'his', 'her').<br><br>Focus on sentence building: subject + verb + complement. Teach polite forms ('Could you tell me...?', 'Would you mind...?') and practice role-plays to simulate interviews or registration forms.</p>
+          <p class="small-title">Explicación (ES):</p>
+          <p>El vocabulario sobre información personal incluye palabras y preguntas para describir identidad y antecedentes: 'name', 'age', 'address', 'occupation', 'nationality', 'marital status'. Las estructuras gramaticales a practicar son interrogativos simples ('What is your name?'), respuestas cortas ('Yes, I am.' / 'No, I don't.'), y adjetivos posesivos ('my', 'your', 'his', 'her').<br><br>Enfóquese en la construcción de oraciones: sujeto + verbo + complemento. Enseñe fórmulas de cortesía ('Could you tell me...?', 'Would you mind...?') y practique role-plays para simular entrevistas o formularios de inscripción.</p>
+          <div class="mt-3">
+            <h6>Examples:</h6>
+            
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">What's your full name?</span><br>
+                <strong>ES:</strong> <span class="example-translation">¿Cuál es tu nombre completo?</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('What\'s your full name?', '¿Cuál es tu nombre completo?', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('What\'s your full name?', '¿Cuál es tu nombre completo?', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">I live at 25 King Street.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Vivo en la calle King 25.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('I live at 25 King Street.', 'Vivo en la calle King 25.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('I live at 25 King Street.', 'Vivo en la calle King 25.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="accordion-item fade-in topic-block">
+      <h2 class="accordion-header" id="heading-t3">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-t3" aria-expanded="false" aria-controls="collapse-t3">
+          Time Expressions (before, ago, etc.)
+        </button>
+      </h2>
+      <div id="collapse-t3" class="accordion-collapse collapse" aria-labelledby="heading-t3" data-bs-parent="#topicsAccordion">
+        <div class="accordion-body">
+          <p><strong>Explanation (EN):</strong></p>
+          <p>Time expressions provide context and determine tense choice. 'Before' locates an event earlier than another (I had eaten before she arrived). 'Ago' indicates how long before the present an event took place ('He left two hours ago'). Other useful phrases include 'in the morning', 'last year', 'by the time'.</p>
+          <p class="small-title">Explicación (ES):</p>
+          <p>Las expresiones de tiempo proporcionan contexto y determinan la elección del tiempo verbal. 'Before' sitúa un evento anterior a otro (I had eaten before she arrived). 'Ago' indica cuánto tiempo antes del presente ocurrió un evento ('He left two hours ago'). Otras frases útiles: 'in the morning', 'last year', 'by the time'.</p>
+          <div class="mt-3">
+            <h6>Examples:</h6>
+            
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">She arrived two days ago.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Ella llegó hace dos días.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('She arrived two days ago.', 'Ella llegó hace dos días.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('She arrived two days ago.', 'Ella llegó hace dos días.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">I finished my homework before dinner.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Terminé mi tarea antes de la cena.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('I finished my homework before dinner.', 'Terminé mi tarea antes de la cena.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('I finished my homework before dinner.', 'Terminé mi tarea antes de la cena.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="accordion-item fade-in topic-block">
+      <h2 class="accordion-header" id="heading-t4">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-t4" aria-expanded="false" aria-controls="collapse-t4">
+          Present Perfect (experiences & results)
+        </button>
+      </h2>
+      <div id="collapse-t4" class="accordion-collapse collapse" aria-labelledby="heading-t4" data-bs-parent="#topicsAccordion">
+        <div class="accordion-body">
+          <p><strong>Explanation (EN):</strong></p>
+          <p>The Present Perfect links past actions to the present. Use it for life experiences ('I have visited France'), for actions with relevance now ('She has lost her keys' implies she still doesn't have them), and for recent actions without specifying when ('They have just arrived').<br><br>Form: <code class='kwd'>have/has + past participle</code>. For negatives, insert 'not' (hasn't/haven't). For questions, invert the auxiliary ('Have you ever...?').<br><br>Differentiate uses: 'since' marks the starting point (I have lived here since 2010), 'for' marks duration (I have lived here for five years). 'Already' expresses that something happened earlier than expected ('I've already eaten'), 'yet' is used mainly in negative sentences and questions ('Have you finished yet?' / 'I haven't finished yet'). Contrast Present Perfect with Simple Past: Present Perfect is used for unspecified times with relevance to the present, while Simple Past refers to finished actions at a definite past time.</p>
+          <p class="small-title">Explicación (ES):</p>
+          <p>El Present Perfect conecta acciones pasadas con el presente. Se usa para experiencias de vida ('I have visited France'), para acciones con relevancia ahora ('She has lost her keys' implica que aún no las tiene), y para acciones recientes sin especificar cuándo ('They have just arrived').<br><br>Forma: <code class='kwd'>have/has + past participle</code>. En negativas se inserta 'not' (hasn't/haven't). En preguntas, se invierte el auxiliar ('Have you ever...?').<br><br>Diferenciar usos: 'since' marca el punto de inicio (I have lived here since 2010), 'for' marca duración (I have lived here for five years). 'Already' expresa que algo pasó antes de lo esperado ('I've already eaten'), 'yet' se usa en negativas y preguntas ('Have you finished yet?' / 'I haven't finished yet'). Contraste con Simple Past: Present Perfect para tiempos no especificados y relevancia presente; Simple Past para acciones finalizadas en un tiempo definido.</p>
+          <div class="mt-3">
+            <h6>Examples:</h6>
+            
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">I have visited London three times.</span><br>
+                <strong>ES:</strong> <span class="example-translation">He visitado Londres tres veces.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('I have visited London three times.', 'He visitado Londres tres veces.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('I have visited London three times.', 'He visitado Londres tres veces.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">She has already finished her exam.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Ella ya terminó su examen.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('She has already finished her exam.', 'Ella ya terminó su examen.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('She has already finished her exam.', 'Ella ya terminó su examen.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">Have you done your homework yet?</span><br>
+                <strong>ES:</strong> <span class="example-translation">¿Ya hiciste tu tarea?</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('Have you done your homework yet?', '¿Ya hiciste tu tarea?', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('Have you done your homework yet?', '¿Ya hiciste tu tarea?', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="accordion-item fade-in topic-block">
+      <h2 class="accordion-header" id="heading-t5">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-t5" aria-expanded="false" aria-controls="collapse-t5">
+          Since vs For
+        </button>
+      </h2>
+      <div id="collapse-t5" class="accordion-collapse collapse" aria-labelledby="heading-t5" data-bs-parent="#topicsAccordion">
+        <div class="accordion-body">
+          <p><strong>Explanation (EN):</strong></p>
+          <p>Use <code class='kwd'>since</code> to indicate the starting point of a period (linked to the present). Examples: 'since 2018', 'since Monday', 'since I was a child'. Use <code class='kwd'>for</code> to indicate the duration: 'for two years', 'for a long time', 'for three days'. When practising, ask students to form sentences with both to express continuity up to now.</p>
+          <p class="small-title">Explicación (ES):</p>
+          <p>Use <code class='kwd'>since</code> para indicar el punto de inicio de un periodo (con conexión al presente). Ejemplos: 'since 2018', 'since Monday', 'since I was a child'. Use <code class='kwd'>for</code> para indicar duración: 'for two years', 'for a long time', 'for three days'. Al practicar, pida a los alumnos que formen oraciones con ambos para expresar continuidad hasta el presente.</p>
+          <div class="mt-3">
+            <h6>Examples:</h6>
+            
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">She has worked here since 2015.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Ella trabaja aquí desde 2015.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('She has worked here since 2015.', 'Ella trabaja aquí desde 2015.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('She has worked here since 2015.', 'Ella trabaja aquí desde 2015.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">I have known him for ten years.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Lo conozco desde hace diez años.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('I have known him for ten years.', 'Lo conozco desde hace diez años.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('I have known him for ten years.', 'Lo conozco desde hace diez años.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="accordion-item fade-in topic-block">
+      <h2 class="accordion-header" id="heading-t6">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-t6" aria-expanded="false" aria-controls="collapse-t6">
+          Already / Yet (usage)
+        </button>
+      </h2>
+      <div id="collapse-t6" class="accordion-collapse collapse" aria-labelledby="heading-t6" data-bs-parent="#topicsAccordion">
+        <div class="accordion-body">
+          <p><strong>Explanation (EN):</strong></p>
+          <p>'Already' is typically used in affirmative sentences to say something happened earlier than expected: 'I have already eaten.' 'Yet' is used in negatives and questions to indicate something is expected to happen: 'I haven't finished yet.' / 'Have you finished yet?'. Place 'already' generally before the main verb or after the auxiliary, and 'yet' at the end of the clause.</p>
+          <p class="small-title">Explicación (ES):</p>
+          <p>'Already' se usa en oraciones afirmativas para decir que algo ocurrió antes de lo esperado: 'I have already eaten.' 'Yet' se usa en negativas y preguntas para indicar que se espera que algo suceda: 'I haven't finished yet.' / 'Have you finished yet?'. 'Already' suele colocarse antes del verbo principal o después del auxiliar, y 'yet' al final de la cláusula.</p>
+          <div class="mt-3">
+            <h6>Examples:</h6>
+            
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">They have already left.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Ya se han ido.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('They have already left.', 'Ya se han ido.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('They have already left.', 'Ya se han ido.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">Has he called you yet?</span><br>
+                <strong>ES:</strong> <span class="example-translation">¿Te llamó ya?</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('Has he called you yet?', '¿Te llamó ya?', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('Has he called you yet?', '¿Te llamó ya?', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="accordion-item fade-in topic-block">
+      <h2 class="accordion-header" id="heading-t7">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-t7" aria-expanded="false" aria-controls="collapse-t7">
+          Conditionals (Type 1 and Type 2)
+        </button>
+      </h2>
+      <div id="collapse-t7" class="accordion-collapse collapse" aria-labelledby="heading-t7" data-bs-parent="#topicsAccordion">
+        <div class="accordion-body">
+          <p><strong>Explanation (EN):</strong></p>
+          <p>Conditional sentences express dependent relationships between two clauses. Type 1 (real, probable) uses the Present Simple in the if-clause and <code class='kwd'>will</code> in the main clause: 'If it rains, we will cancel the picnic.' Type 1 talks about real future possibilities.<br><br>Type 2 expresses hypothetical or unlikely situations in the present or future: the if-clause uses the Past Simple and the main clause uses <code class='kwd'>would + infinitive</code>: 'If I had more money, I would travel the world.' This is not a past action — it's a present unreal condition. Teach students to notice the shift in meaning when the verb forms change.</p>
+          <p class="small-title">Explicación (ES):</p>
+          <p>Las oraciones condicionales expresan relaciones dependientes entre dos cláusulas. Tipo 1 (real, probable) usa Present Simple en la cláusula if y <code class='kwd'>will</code> en la principal: 'If it rains, we will cancel the picnic.' Tipo 1 habla de posibilidades reales en el futuro.<br><br>El Tipo 2 expresa situaciones hipotéticas o improbables en el presente o futuro: la cláusula if usa Past Simple y la principal usa <code class='kwd'>would + infinitive</code>: 'If I had more money, I would travel the world.' No es una acción pasada — es una condición presente irreale. Enseñe a los alumnos a notar el cambio de significado cuando cambian las formas verbales.</p>
+          <div class="mt-3">
+            <h6>Examples:</h6>
+            
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">If it snows, we will stay home.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Si nieva, nos quedaremos en casa.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('If it snows, we will stay home.', 'Si nieva, nos quedaremos en casa.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('If it snows, we will stay home.', 'Si nieva, nos quedaremos en casa.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">If I were you, I would take the job.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Si yo fuera tú, aceptaría el trabajo.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('If I were you, I would take the job.', 'Si yo fuera tú, aceptaría el trabajo.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('If I were you, I would take the job.', 'Si yo fuera tú, aceptaría el trabajo.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="accordion-item fade-in topic-block">
+      <h2 class="accordion-header" id="heading-t8">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-t8" aria-expanded="false" aria-controls="collapse-t8">
+          Probability (present) — Must / Can't / Might
+        </button>
+      </h2>
+      <div id="collapse-t8" class="accordion-collapse collapse" aria-labelledby="heading-t8" data-bs-parent="#topicsAccordion">
+        <div class="accordion-body">
+          <p><strong>Explanation (EN):</strong></p>
+          <p>Expressions of probability use modal verbs. <code class='kwd'>Must</code> + infinitive indicates high certainty: 'She must be at work' (strong inference). <code class='kwd'>Can't</code> + infinitive indicates strong impossibility: 'He can't be serious.' <code class='kwd'>Might</code> / <code class='kwd'>may</code> indicate possibility with less certainty: 'They might come later.'<br><br>Focus on how context and evidence affect the speaker's degree of certainty. Drilling short conversations that include evidence ('The lights are on — she must be home') helps internalize usage.</p>
+          <p class="small-title">Explicación (ES):</p>
+          <p>Las expresiones de probabilidad usan verbos modales. <code class='kwd'>Must</code> + infinitivo indica alta certeza: 'She must be at work' (fuerte inferencia). <code class='kwd'>Can't</code> + infinitivo indica alta imposibilidad: 'He can't be serious.' <code class='kwd'>Might</code> / <code class='kwd'>may</code> indican posibilidad con menor certeza: 'They might come later.'<br><br>Enfóquese en cómo el contexto y las pruebas afectan el grado de certeza del hablante. Ejercicios cortos que incluyan evidencias ayudan a interiorizar el uso.</p>
+          <div class="mt-3">
+            <h6>Examples:</h6>
+            
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">She must be the teacher — she knows everyone's name.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Debe de ser la profesora — conoce los nombres de todos.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('She must be the teacher — she knows everyone\'s name.', 'Debe de ser la profesora — conoce los nombres de todos.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('She must be the teacher — she knows everyone\'s name.', 'Debe de ser la profesora — conoce los nombres de todos.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">He can't be at home; his car isn't there.</span><br>
+                <strong>ES:</strong> <span class="example-translation">No puede estar en casa; su auto no está.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('He can\'t be at home; his car isn\'t there.', 'No puede estar en casa; su auto no está.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('He can\'t be at home; his car isn\'t there.', 'No puede estar en casa; su auto no está.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="accordion-item fade-in topic-block">
+      <h2 class="accordion-header" id="heading-t9">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-t9" aria-expanded="false" aria-controls="collapse-t9">
+          Must + infinitive & Can't + infinitive (modal uses)
+        </button>
+      </h2>
+      <div id="collapse-t9" class="accordion-collapse collapse" aria-labelledby="heading-t9" data-bs-parent="#topicsAccordion">
+        <div class="accordion-body">
+          <p><strong>Explanation (EN):</strong></p>
+          <p><code class='kwd'>Must</code> expresses obligation ('You must wear a uniform') or logical conclusion depending on context. For obligation in the past, use <code class='kwd'>had to</code>. <code class='kwd'>Can't</code> with infinitive expresses certainty of impossibility when drawing logical conclusions ('She can't be the author — the signature is different').<br><br>Practice modal meanings by distinguishing rules (obligation) from deductions (certainty). Students often confuse <code class='kwd'>must</code> for both; clarify through examples and transformations.</p>
+          <p class="small-title">Explicación (ES):</p>
+          <p><code class='kwd'>Must</code> expresa obligación ('You must wear a uniform') o conclusión lógica según el contexto. Para obligación en pasado se usa <code class='kwd'>had to</code>. <code class='kwd'>Can't</code> con infinitivo expresa certeza de imposibilidad al hacer deducciones ('She can't be the author — the signature is different').<br><br>Practique distinguir entre reglas (obligación) y deducciones (certeza). Los estudiantes suelen confundir los usos; aclare con ejemplos y transformaciones.</p>
+          <div class="mt-3">
+            <h6>Examples:</h6>
+            
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">You must finish the assignment by Friday.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Debes terminar la tarea para el viernes.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('You must finish the assignment by Friday.', 'Debes terminar la tarea para el viernes.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('You must finish the assignment by Friday.', 'Debes terminar la tarea para el viernes.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">He can't know the answer — he wasn't in class.</span><br>
+                <strong>ES:</strong> <span class="example-translation">No puede saber la respuesta — no estuvo en clase.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('He can\'t know the answer — he wasn\'t in class.', 'No puede saber la respuesta — no estuvo en clase.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('He can\'t know the answer — he wasn\'t in class.', 'No puede saber la respuesta — no estuvo en clase.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="accordion-item fade-in topic-block">
+      <h2 class="accordion-header" id="heading-t10">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-t10" aria-expanded="false" aria-controls="collapse-t10">
+          Predictions with 'will'
+        </button>
+      </h2>
+      <div id="collapse-t10" class="accordion-collapse collapse" aria-labelledby="heading-t10" data-bs-parent="#topicsAccordion">
+        <div class="accordion-body">
+          <p><strong>Explanation (EN):</strong></p>
+          <p>'Will' is the standard modal for simple predictions and spontaneous decisions: 'It will rain tomorrow.' or 'I'll help you with that.' For predictions based on evidence, other modals or present continuous might be used ('Looks like it's going to rain', 'They're flying next week'). Teach students to use 'will' for forecasts or promises.</p>
+          <p class="small-title">Explicación (ES):</p>
+          <p>'Will' es el modal estándar para predicciones simples y decisiones espontáneas: 'It will rain tomorrow.' o 'I'll help you with that.' Para predicciones basadas en evidencia se usan otras formas ('Looks like it's going to rain', 'They're flying next week'). Enseñe 'will' para pronósticos o promesas.</p>
+          <div class="mt-3">
+            <h6>Examples:</h6>
+            
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">I think it will be a good film.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Creo que será una buena película.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('I think it will be a good film.', 'Creo que será una buena película.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('I think it will be a good film.', 'Creo que será una buena película.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">I'll answer the phone.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Contestaré el teléfono.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('I\'ll answer the phone.', 'Contestaré el teléfono.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('I\'ll answer the phone.', 'Contestaré el teléfono.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="accordion-item fade-in topic-block">
+      <h2 class="accordion-header" id="heading-t11">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-t11" aria-expanded="false" aria-controls="collapse-t11">
+          Reported Speech (statements) & Use of tell / say
+        </button>
+      </h2>
+      <div id="collapse-t11" class="accordion-collapse collapse" aria-labelledby="heading-t11" data-bs-parent="#topicsAccordion">
+        <div class="accordion-body">
+          <p><strong>Explanation (EN):</strong></p>
+          <p>Reported speech (indirect speech) changes the original speaker's words into a reporting clause. For statements, move the tense one step back in many cases: direct: 'She said, "I am tired."' → reported: 'She said (that) she was tired.' Change pronouns and time expressions as necessary ('today' → 'that day', 'tomorrow' → 'the next day').<br><br>Distinguish <code class='kwd'>say</code> and <code class='kwd'>tell</code>: <code class='kwd'>say</code> is usually used without an indirect object ('He said that...'), while <code class='kwd'>tell</code> typically takes an object ('He told me that...'). Practise conversion exercises from direct to reported speech and back, focusing on tense shifts and reporting verbs.</p>
+          <p class="small-title">Explicación (ES):</p>
+          <p>El estilo indirecto transforma las palabras del hablante original en una cláusula de reporte. Para declaraciones, en muchos casos se retrocede un tiempo verbal: directo: 'She said, "I am tired."' → reportado: 'She said (that) she was tired.' Cambie pronombres y expresiones temporales según sea necesario ('today' → 'that day', 'tomorrow' → 'the next day').<br><br>Distinga <code class='kwd'>say</code> y <code class='kwd'>tell</code>: <code class='kwd'>say</code> se usa sin objeto indirecto ('He said that...'), mientras que <code class='kwd'>tell</code> suele llevar objeto ('He told me that...'). Practique ejercicios de conversión, prestando atención a los cambios de tiempo verbal y a los verbos de reporte.</p>
+          <div class="mt-3">
+            <h6>Examples:</h6>
+            
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">Direct: "I will be late," he said. → Reported: He said (that) he would be late.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Directo: "Llegaré tarde", dijo él. → Reportado: Dijo (que) llegaría tarde.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('Direct: &quot;I will be late,&quot; he said. → Reported: He said (that) he would be late.', 'Directo: &quot;Llegaré tarde&quot;, dijo él. → Reportado: Dijo (que) llegaría tarde.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('Direct: &quot;I will be late,&quot; he said. → Reported: He said (that) he would be late.', 'Directo: &quot;Llegaré tarde&quot;, dijo él. → Reportado: Dijo (que) llegaría tarde.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+            <div class="example-row">
+              <div class="flex-fill">
+                <strong>EN:</strong> <span class="example-text">She told me she was leaving.</span><br>
+                <strong>ES:</strong> <span class="example-translation">Ella me dijo que se iba.</span>
+              </div>
+              <div class="btn-group-vertical">
+                <button class="btn btn-outline-primary speech-btn" onclick="speakExample('She told me she was leaving.', 'Ella me dijo que se iba.', 'en')">🔊 EN</button>
+                <button class="btn btn-outline-secondary speech-btn" onclick="speakExample('She told me she was leaving.', 'Ella me dijo que se iba.', 'es')">🔊 ES</button>
+              </div>
+            </div>
+        
+          </div>
+        </div>
+      </div>
+    </div>
+           <section id="actividad" class="mb-4">
+          <div class="card p-4 topic-card">
+            <h3>Actividad: Traducción (EN ⇄ ES)</h3>
+            <p><strong>Indicaciones:</strong> Traducí las oraciones y presioná 'Comprobar' para ver si coinciden con la respuesta esperada. Esta actividad simula una pequeña parte de un examen de comprensión/producción.</p>
+
+            <ol id="translate-list">
+              <li data-answer="hola, cómo estás">Translate to EN: "Hola, ¿cómo estás?" — <input class="form-control answer-input" data-index="0" placeholder="Escribí la traducción en inglés"></li>
+              <li data-answer="i am fine, thanks">Translate to ES: "I am fine, thanks." — <input class="form-control answer-input" data-index="1" placeholder="Escribí la traducción en español"></li>
+              <li data-answer="voy a la escuela cada dia">Translate to EN: "Voy a la escuela cada día." — <input class="form-control answer-input" data-index="2" placeholder="Escribí la traducción en inglés"></li>
+            
+              <li data-answer="ella estudia todos los dias">Translate to EN: "She studies every day"
+                <input class="form-control d-inline-block mt-2 translate-input" data-index="3" placeholder="Escribí la traducción"></li>
+              <li data-answer="ellos fueron al parque">Translate to EN: "They went to the park"
+                <input class="form-control d-inline-block mt-2 translate-input" data-index="4" placeholder="Escribí la traducción"></li>
+              <li data-answer="mañana voy a viajar">Translate to EN: "I will travel tomorrow"
+                <input class="form-control d-inline-block mt-2 translate-input" data-index="5" placeholder="Escribí la traducción"></li>
+
+            </ol>
+            <div class="d-flex gap-2 mt-3">
+              <button id="check-translate" class="btn btn-primary">Comprobar</button>
+              <button id="show-answers" class="btn btn-outline-secondary">Mostrar respuestas</button>
+              <div id="translate-feedback" class="align-self-center ms-2"></div>
+            </div>
+          </div>
+        </section>
+           <section id="practica" class="mb-4">
+          <div class="card p-4 topic-card">
+            <h3>Práctica tipo examen</h3>
+            <p>Ejercicio 1 — Completa con la forma correcta: <br>She (go) to school every day. → <input id="pr1" class="form-control d-inline-block w-50" placeholder="Respuesta"></p>
+            <p class="mt-2">Ejercicio 2 — Pregunta en pasado: Convertí: You saw the movie. → <input id="pr2" class="form-control d-inline-block w-50" placeholder="Respuesta"></p>
+            <div class="mt-3">
+              <button id="check-practice" class="btn btn-success">Corregir práctica</button>
+              <button id="show-practice-answers" class="btn btn-outline-secondary ms-2">Mostrar respuestas</button>
+              <div id="practice-feedback" class="mt-2"></div>
+            </div>
+  <h2>Consejos para rendir mejor en el colegio</h2>
+  <ul>
+    <li><strong>Organizá tu tiempo:</strong> Estudiá un poco cada día para no dejar todo para último momento.</li>
+    <li><strong>Tomá apuntes claros:</strong> Escribí resúmenes cortos y ordenados después de cada clase.</li>
+    <li><strong>Practicá con ejercicios:</strong> Repetir actividades ayuda a que todo quede más claro.</li>
+    <li><strong>Preguntá cuando tengas dudas:</strong> Entender bien es más importante que memorizar.</li>
+    <li><strong>Dormí bien antes de un examen:</strong> La memoria funciona mejor cuando descansás.</li>
+    <li><strong>Leé todo el examen antes de empezar:</strong> Así organizás tu tiempo y sabés qué responder primero.</li>
+    <li><strong>Empezá por lo que sabés:</strong> Respondé primero lo fácil para ganar confianza.</li>
+  </ul>
+</section>
+
+          </div>
+        </section>
+    
+    </div> 
+  </main>
+
+
+<footer class="py-4 bg-white shadow-sm">
+  <div class="container text-center">
+    <small>
+      <strong>Proyecto de Ingles</strong><br>
+    
+      Esta página web es una guía educativa sobre Ingles de 4TO AÑO.<br>
+      Hecho por: David Gautos, Tiziano Cori Cuenca, Nahuel Salces, Emiliano Prieto, Thiago Vallejo, Ciro Othatceguy.
+      Escuela: Victor mercante Secundaria Tecnica N3<br>
+      &copy; 2025 - Todos los derechos reservados<br>
+      <a href="#inicio">Inicio</a> | 
+      <a href="#practica"> Examen</a>
+    </small>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+body {
+  background-color: rgb(0, 0, 0);
+}
+
+h1 {
+  color: rgb(155, 25, 241);
+  text-align: center;
+  font-family: fantasy;
+}
+
+p {
+  color: rgb(243, 243, 243);
+  font-family: cursive;
+  font-size: 17px;
+}
+
+h2 {
+  color: rgb(155, 25, 241);
+  text-align: ventada;
+  font-family: fantasy;
+}
+h3 {
+  color: rgb(215, 89, 231);
+  text-align: ventada;
+  font-family: fantasy;
+}
+
+p {
+  color: rgb(252, 252, 252);
+  font-family: cursive;
+  font-size: 15px;
+}
+
+li {
+  color:rgb(253, 253, 253);
+  font-family: cursive;
+  font-size: 15px;
+}
+
+button {
+    background-color: aqua;
+    padding: 50;
+}
